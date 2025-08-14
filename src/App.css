@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fefae0; /* màu nền cá nhân */
+  color: #000000; /* màu chữ mặc định */
+}
+#home {
+  background-image: url("/back.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.navbar {
+  background-color: #0a400c; /* màu nền navbar */
+  color: #ffffff;
+}
+
+.navbar li {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.navbar li:hover {
+  color: #ff9800; /* màu hover custom */
+}
+
+.logo img {
+  height: 50px; /* kích thước logo */
+}
+
+.role {
+  font-size: 50px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #ff9800;
+}
+
+.name {
+  font-size: 100px;
+  margin: 10px 0;
+  font-family: Georgia, serif;
+  font-weight: bold;
+  color: #ff9800;
+}
+
+.description {
+  font-size: 22px;
+  line-height: 1.6;
+}
+
+.hero-image img {
+  width: 450px;
+  height: auto;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .hero-image img {
+    margin-top: 20px;
+  }
+}
+
+/* Test */
+
+/* Navbar trượt xuống */
+.navbar {
+  animation: slideDown 1s ease-in-out;
+}
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Hero text fade-in */
+.hero-text {
+  animation: fadeInLeft 1.2s ease-in-out;
+}
+@keyframes fadeInLeft {
+  from {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Hover image phóng to */
+.hero-image img {
+  transition: transform 0.4s ease;
+}
+.hero-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Nút bấm nhấp nháy */
+button {
+  transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: #ff9800;
+  color: white;
+}
+
+/* Tạo card 3D click vào là nó nổi lên*/
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+[data-aos="fade-up"] {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+}
+[data-aos="fade-up"].aos-animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* làm cho hình ảnh hiện ra mượt */
+.bg-parallax {
+  background-image: url("/background.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
