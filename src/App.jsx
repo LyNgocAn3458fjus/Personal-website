@@ -79,97 +79,135 @@ function App() {
               contentType="html" // Cho phép dùng HTML xuống dòng
             />
           </div>
-          {/* <div className="flex-grow-1 text-center text-lg-start">
-            <h2 className="fw-bold">I'm An</h2>
-            <h4 className="text-primary fw-bold">FULL-STACK DEVELOPER</h4>
-            <p className="lead">
-              Welcome to my personal website! I have a feeling today is going to
-              be amazing.
-            </p>
-          </div> */}
+
           <div className="col-lg-6 text-center" data-aos="fade-up-right">
             <img
               src="/profile2.png"
               alt="Profile"
               className="img-fluid rounded-circle"
-              style={{ maxWidth: "250px" }}
+              style={{
+                maxWidth: "300px",
+                backgroundColor: "white",
+                padding: "15px",
+              }}
             />
           </div>
         </div>
       </section>
 
       {/* About Section */}
-      <section id="about" className="py-5 bg-parallax" data-aos="fade-up">
+      <section id="about" className="py-5 " data-aos="fade-up">
         <div className="container">
           <h3 className="fw-bold mb-3">About Me</h3>
-          <p>
-            I’m An, a Full-stack developer who has recently graduated. I have a
-            strong passion for software development and am always eager to learn
-            and challenge myself. During my internship at a company, I gained
-            valuable knowledge and skills — from team collaboration to
-            optimizing product performance. Besides coding, I’m also passionate
-            about UI/UX, as I believe that a great product should not only
-            function well but also look beautiful and be user-friendly — simply
-            because I love aesthetics. My goal is to become a well-rounded
-            developer with the ability to lead and mentor the next generation of
-            programmers.
-          </p>
-
-          <h4 className="mt-4">Technical Skills</h4>
-          <p>Photography</p>
-          <div className="progress mb-3">
-            <div className="progress-bar bg-dark" style={{ width: "95%" }}>
-              95%
+          <div className="container d-flex flex-column flex-lg-row aligh-item-center">
+            <div className="container col-lg-6 mb-4 mb-lg-0">
+              <p>
+                I’m An, a Full-stack developer who has recently graduated. I
+                have a strong passion for software development and am always
+                eager to learn and challenge myself. During my internship at a
+                company, I gained valuable knowledge and skills — from team
+                collaboration to optimizing product performance. Besides coding,
+                I’m also passionate about UI/UX, as I believe that a great
+                product should not only function well but also look beautiful
+                and be user-friendly — simply because I love aesthetics. My goal
+                is to become a well-rounded developer with the ability to lead
+                and mentor the next generation of programmers.
+              </p>
             </div>
-          </div>
+            <div className="container col-lg-6 mb-4 mb-lg-0">
+              <div className="row">
+                <div className="col-12 col-sm-6 d-flex align-items-start gap-2">
+                  <div>
+                    <span className="fw-bold text-white">Full Name:</span>
+                    <span className="text-secondary mx-2">Ly Ngoc An</span>
+                  </div>
+                </div>
 
-          <p>Web Design</p>
-          <div className="progress mb-3">
-            <div className="progress-bar bg-dark" style={{ width: "85%" }}>
-              85%
+                {/* Item */}
+                <div className="col-12 col-sm-6 d-flex align-items-start gap-2">
+                  <div>
+                    <span className="fw-bold text-white">Age:</span>
+                    <span className="text-secondary mx-2">29</span>
+                  </div>
+                </div>
+              </div>
+
+              <div className="row">
+                <div className="col-12 col-sm-6 d-flex align-items-start gap-2">
+                  <div>
+                    <span className="fw-bold text-white">Location:</span>
+                    <span className="text-secondary mx-2">
+                      Ho Chi Minh City
+                    </span>
+                  </div>
+                </div>
+
+                {/* Item */}
+                <div className="col-12 col-sm-6 d-flex align-items-start gap-2">
+                  <div>
+                    <span className="fw-bold text-white">Favorite:</span>
+                    <span className="text-secondary mx-2">
+                      photographer, designer
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <div className="row">
+                <div className="col-12 col-sm-6 d-flex align-items-start gap-2">
+                  <div>
+                    <span className="fw-bold text-white">Study:</span>
+                    <span className="text-secondary mx-2">Huflit</span>
+                  </div>
+                </div>
+
+                {/* Item */}
+                <div className="col-12 col-sm-6 d-flex align-items-start gap-2">
+                  <div>
+                    <span className="fw-bold text-white">State:</span>
+                    <span className="text-secondary mx-2">Single</span>
+                  </div>
+                </div>
+              </div>
             </div>
-          </div>
-
-          <p>Photoshop</p>
-          <div className="progress mb-3">
-            <div className="progress-bar bg-dark" style={{ width: "80%" }}>
-              80%
-            </div>
-          </div>
-
-          <button className="btn btn-dark mt-3">
-            <i className="bi bi-download"></i> Download Resume
-          </button>
+          </div> 
         </div>
       </section>
 
       {/* Portfolio Section */}
-      <section id="portfolio" className="py-5 bg-light" data-aos="fade-right">
+      <section id="portfolio" className="py-5" data-aos="fade-right">
         <div className="container">
           <h2 className="mb-4">Portfolio</h2>
           <div className="row g-4">
             <div className="col-md-4">
               <div className="card">
                 <img
-                  src="/project1.jpg"
+                  src="/ecommer.jpg"
                   className="card-img-top"
-                  alt="Project 1"
+                  alt="e-commerce"
+                  style={{
+                    width: "auto",
+                    height: "300px",
+                  }}
                 />
                 <div className="card-body">
                   <h5 className="card-title">E-commerce Website</h5>
-                  <p className="card-text">React, Node.js, MongoDB</p>
+                  <p className="card-text">React, Node.js, MySQL</p>
                 </div>
               </div>
             </div>
             <div className="col-md-4">
               <div className="card">
                 <img
-                  src="/project2.jpg"
+                  src="/blog.jpg"
                   className="card-img-top"
-                  alt="Project 2"
+                  alt="blog"
+                  style={{
+                    height: "300px",
+                  }}
                 />
                 <div className="card-body">
-                  <h5 className="card-title">Portfolio Website</h5>
+                  <h5 className="card-title">Blog Website</h5>
                   <p className="card-text">HTML, CSS, JavaScript</p>
                 </div>
               </div>
@@ -177,12 +215,15 @@ function App() {
             <div className="col-md-4">
               <div className="card">
                 <img
-                  src="/project3.jpg"
+                  src="/TODO.jpg"
                   className="card-img-top"
-                  alt="Project 3"
+                  alt="todo"
+                  style={{
+                    height: "300px",
+                  }}
                 />
                 <div className="card-body">
-                  <h5 className="card-title">Task Management App</h5>
+                  <h5 className="card-title">Todo App</h5>
                   <p className="card-text">React, Firebase</p>
                 </div>
               </div>
@@ -221,18 +262,30 @@ function App() {
       </section>
 
       {/* Experience Section */}
-      <section id="experience" className="py-5 bg-light" data-aos="fade-right">
-        <div className="container">
-          <h2 className="mb-4">Experience</h2>
-          <ul className="list-group">
-            <li className="list-group-item">
-              <strong>Full-stack Developer</strong> - ABC Company (2022 -
-              Present)
-            </li>
-            <li className="list-group-item">
-              <strong>Frontend Developer</strong> - XYZ Agency (2020 - 2022)
-            </li>
-          </ul>
+
+      <section id="experience" className="py-5" data-aos="fade-right">
+        <div className="container d-flex flex-column flex-lg-row align-items-center">
+          {/*sắp xếp 2 thành phần trên cùng hàng theo flexbox */}
+          <div className="container">
+            <h2 className="mb-4">Experience</h2>
+            <ul className="list-group">
+              <li className="list-group-item">
+                <strong>Frontend Developer</strong> - HoaSonInforTech (8/2024 -
+                12/2025)
+              </li>
+            </ul>
+          </div>
+          <div className="container">
+            <img
+              src="/coding.jpg"
+              alt="Profile"
+              className="img-fluid"
+              style={{
+                maxWidth: "400px",
+                marginLeft: "200px",
+              }}
+            />
+          </div>
         </div>
       </section>
 
@@ -270,7 +323,7 @@ function App() {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-5 bg-light" data-aos="fade-right">
+      <section id="contact" className="py-5" data-aos="fade-right">
         <div className="container">
           <h2 className="mb-4">Contact</h2>
           <form>

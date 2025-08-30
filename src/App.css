@@ -1,18 +1,18 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background-color: #fefae0; /* màu nền cá nhân */
-  color: #000000; /* màu chữ mặc định */
+  background-color: #2d2d2d; /* màu nền cá nhân */
+  color: #ffffff; /* màu chữ mặc định */
 }
 #home {
-  background-image: url("/back.jpg");
+  background-image: url("/public/bkr.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 
 .navbar {
-  background-color: #0a400c; /* màu nền navbar */
+  background-color: #000000; /* màu nền navbar */
   color: #ffffff;
 }
 
