@@ -10,8 +10,23 @@ body {
   background-position: center;
   background-repeat: no-repeat;
 }
+#contact{
+  background-image: url("/public/backgblack.jpg");
+  background-size: cover;
+  background-position:center;
+  background-repeat:no-repeat;
 
-.navbar {
+}
+#blog{
+  background-image:url("/public/ex1.jpg");
+  
+
+}
+#about{
+  background-image: url("/public/exp.jpg");
+}
+
+.navbar { 
   background-color: #000000; /* màu nền navbar */
   color: #ffffff;
 }
